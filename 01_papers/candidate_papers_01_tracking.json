@@ -1,0 +1,48 @@
+{
+  "sequence_id": "01",
+  "candidate_file": "candidate_papers_01.md",
+  "query": "Threads military image",
+  "last_updated": "2026-11-19 15:14:52",
+  "summary": {
+    "total_candidates": 10,
+    "total_included": 3,
+    "oa_downloaded": 1,
+    "subscription_provided": 0,
+    "subscription_pending": 2
+  },
+  "oa_downloaded_papers": [
+    {
+      "index": 3,
+      "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+      "first_author": "Hassija",
+      "year": 2023,
+      "source": "Cognitive Computation",
+      "doi": "https://doi.org/10.1007/s12559-023-10179-8",
+      "pdf_filename": "2023_Hassija_Interpreting_Black-Box_Models__A_Re.pdf",
+      "pdf_path": "01_papers/raw_pdf/2023_Hassija_Interpreting_Black-Box_Models__A_Re.pdf",
+      "file_size_kb": 2143.4,
+      "download_time": "2026-11-19 15:14:10"
+    }
+  ],
+  "subscription_provided_papers": [],
+  "subscription_pending_papers": [
+    {
+      "index": 1,
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "first_author": "Park",
+      "year": 2023,
+      "source": "ACM Symposium on User Interface Software and Technology (UIST)",
+      "doi": "https://doi.org/10.1145/3586183.3606763",
+      "suggested_filename": "2023_Park_Generative_Agents__Interactive_Simu.pdf"
+    },
+    {
+      "index": 2,
+      "title": "On the Road to 6G: Visions, Requirements, Key Technologies, and Testbeds",
+      "first_author": "Wang",
+      "year": 2023,
+      "source": "IEEE Communications Surveys & Tutorials",
+      "doi": "https://doi.org/10.1109/comst.2023.3249835",
+      "suggested_filename": "2023_Wang_On_the_Road_to_6G__Visions,_Require.pdf"
+    }
+  ]
+}

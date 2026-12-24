@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/wei/Documents/GitHub/my_thesis_workspace"
+      ],
+      "command": "/opt/anaconda3/bin/npx"
+    },
+    "literature-workflow": {
+      "args": [
+        "-B",
+        "/Users/wei/Documents/GitHub/my_thesis_workspace/scripts/literature_workflow_mcp.py"
+      ],
+      "command": "/Users/wei/.venvs/thesis_env/bin/python",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

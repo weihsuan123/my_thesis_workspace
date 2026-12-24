@@ -1,0 +1,1677 @@
+{
+  "metadata": {
+    "total_papers": 61,
+    "total_raw_chunks": 31320,
+    "valid_modeled_chunks": 6052,
+    "topic_count": 6,
+    "total_network_edges": 20725,
+    "cross_paper_edges": 16856,
+    "pipeline": {
+      "dim_reduction": "UMAP (5-dim)",
+      "clustering": "Official BERTopic (UMAP + HDBSCAN + c-TF-IDF)",
+      "initial_outliers_merged": 956,
+      "c_tfidf_avg_words_A": 35909.3
+    },
+    "generated_at": "2026-11-19 18:20:18"
+  },
+  "topics": [
+    {
+      "topic_id": 0,
+      "name": "Topic 0: message / chatgpt / information",
+      "short_label": "message / chatgpt / information",
+      "chunk_count": 1809,
+      "keywords": [
+        {
+          "term": "message",
+          "c_tfidf": 0.0309
+        },
+        {
+          "term": "chatgpt",
+          "c_tfidf": 0.0306
+        },
+        {
+          "term": "information",
+          "c_tfidf": 0.0258
+        },
+        {
+          "term": "social",
+          "c_tfidf": 0.0216
+        },
+        {
+          "term": "knowledge",
+          "c_tfidf": 0.0207
+        },
+        {
+          "term": "arguments",
+          "c_tfidf": 0.0203
+        },
+        {
+          "term": "source",
+          "c_tfidf": 0.0198
+        },
+        {
+          "term": "media",
+          "c_tfidf": 0.0198
+        },
+        {
+          "term": "communication",
+          "c_tfidf": 0.0196
+        },
+        {
+          "term": "people",
+          "c_tfidf": 0.0186
+        }
+      ],
+      "paper_coverage": 42,
+      "share_pct": 29.9,
+      "representative_chunks": [
+        {
+          "chunk_id": "1986_Petty_The_Elaboration_Likelihood_Mod.md_400",
+          "paper": "1986_Petty_The_Elaboration_Likelihood_Mod.md",
+          "section": "Body",
+          "excerpt": "The initial (conformity) explanation of multiple source effects is consistent with the view that the mere number of other people advocating a position serves as a simple peripheral cue as to the validity of the advocacy. The second (infor- mation processing) i..."
+        },
+        {
+          "chunk_id": "1986_Petty_The_Elaboration_Likelihood_Mod.md_29",
+          "paper": "1986_Petty_The_Elaboration_Likelihood_Mod.md",
+          "section": "Body",
+          "excerpt": "1981a), which we believe provides a fairly general framework for organizing, categorizing, and understanding the basic processes underlying the effectiveness of persuasive communications. Importantly, the ELM attempts to integrate the many seemingly conflictin..."
+        },
+        {
+          "chunk_id": "1986_Petty_The_Elaboration_Likelihood_Mod.md_387",
+          "paper": "1986_Petty_The_Elaboration_Likelihood_Mod.md",
+          "section": "Body",
+          "excerpt": "Specifically, many day to day persuasion contexts are unlikely to be as high or as low in elaboration likelihood as the conditions we have deliberately created in our initial research. For example, people are sometimes uncertain as to the personal relevance of..."
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "name": "Topic 1: model / information / items",
+      "short_label": "model / information / items",
+      "chunk_count": 1539,
+      "keywords": [
+        {
+          "term": "model",
+          "c_tfidf": 0.0329
+        },
+        {
+          "term": "information",
+          "c_tfidf": 0.0302
+        },
+        {
+          "term": "items",
+          "c_tfidf": 0.0233
+        },
+        {
+          "term": "implementation",
+          "c_tfidf": 0.021
+        },
+        {
+          "term": "analysis",
+          "c_tfidf": 0.0182
+        },
+        {
+          "term": "constructs",
+          "c_tfidf": 0.0181
+        },
+        {
+          "term": "perceived",
+          "c_tfidf": 0.0177
+        },
+        {
+          "term": "cfir",
+          "c_tfidf": 0.0172
+        },
+        {
+          "term": "usefulness",
+          "c_tfidf": 0.017
+        },
+        {
+          "term": "users",
+          "c_tfidf": 0.0165
+        }
+      ],
+      "paper_coverage": 53,
+      "share_pct": 25.4,
+      "representative_chunks": [
+        {
+          "chunk_id": "2020_Hussain_Consumers’_Motivational_Involvement.md_68",
+          "paper": "2020_Hussain_Consumers’_Motivational_Involvement.md",
+          "section": "Body",
+          "excerpt": "> 📊 **Figure 2 presents the SEM technique, which was used to combining CFA for casual path analysis, the regression weight, and model ﬁt summary of the conceptual model. The structural model shows the relationship between the variables. The p-value indicated 0..."
+        },
+        {
+          "chunk_id": "2021_Lee_Perceived_authenticity_of_social_me.md_0",
+          "paper": "2021_Lee_Perceived_authenticity_of_social_me.md",
+          "section": "Body",
+          "excerpt": "---\ntitle: \"Perceived authenticity of social media influencers: scale development and validation\"\nauthors: \"Lee\"\nyear: 2021\njournal: \"Journal of Research in Interactive Marketing\"\ndoi: \"10.1108/JRIM-12-2020-0253\"\nurl: \"https://doi.org/10.1108/JRIM-12-2020-0253..."
+        },
+        {
+          "chunk_id": "2007_Park_The_Effect_of_On-Line_Consumer_Revi.md_31",
+          "paper": "2007_Park_The_Effect_of_On-Line_Consumer_Revi.md",
+          "section": "Body",
+          "excerpt": "The first author thanks Yoonhee Hwang for help with the idea generation of this study. The comments and guidance of Sebum Park is gratefully acknowledged. The authors also thank the editor and reviewers for valuable comments...."
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "name": "Topic 2: social / media / users",
+      "short_label": "social / media / users",
+      "chunk_count": 931,
+      "keywords": [
+        {
+          "term": "social",
+          "c_tfidf": 0.0655
+        },
+        {
+          "term": "media",
+          "c_tfidf": 0.0524
+        },
+        {
+          "term": "users",
+          "c_tfidf": 0.0506
+        },
+        {
+          "term": "information",
+          "c_tfidf": 0.0412
+        },
+        {
+          "term": "service",
+          "c_tfidf": 0.0308
+        },
+        {
+          "term": "switching",
+          "c_tfidf": 0.0301
+        },
+        {
+          "term": "sns",
+          "c_tfidf": 0.0273
+        },
+        {
+          "term": "marketing",
+          "c_tfidf": 0.0266
+        },
+        {
+          "term": "facebook",
+          "c_tfidf": 0.0259
+        },
+        {
+          "term": "adoption",
+          "c_tfidf": 0.0238
+        }
+      ],
+      "paper_coverage": 33,
+      "share_pct": 15.4,
+      "representative_chunks": [
+        {
+          "chunk_id": "2019_Hou_Understanding_Facebook_to_Instagram.md_13",
+          "paper": "2019_Hou_Understanding_Facebook_to_Instagram.md",
+          "section": "Body",
+          "excerpt": "The present study investigates critical factors affecting users’ switching from Facebook to Instagram. “Switching” between online services refers to the action whereby users’ termination or significant reduction in the usage of an existing service, while repla..."
+        },
+        {
+          "chunk_id": "2025_Zhuang_What_makes_UGC_more_popular_on_soci.md_144",
+          "paper": "2025_Zhuang_What_makes_UGC_more_popular_on_soci.md",
+          "section": "Body",
+          "excerpt": "Finally, this study is one of the first to empirically examine the construct of social media UGC popularity. By providing insights into real user behaviour data on social media platforms, this study supplements and confirms the relevant conclusions of previous..."
+        },
+        {
+          "chunk_id": "2014_Chang_The_push,_pull_and_mooring_effects.md_106",
+          "paper": "2014_Chang_The_push,_pull_and_mooring_effects.md",
+          "section": "Body",
+          "excerpt": "The primary objective of this study is to evaluate the factors that affect the switching intention of SNS users based on the PPM framework of migration theory. All push (dissatisfaction and regret), pull (attractive alternatives), and mooring (switching costs)..."
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "name": "Topic 3: pulmonary / hypertension / patients",
+      "short_label": "pulmonary / hypertension / patients",
+      "chunk_count": 922,
+      "keywords": [
+        {
+          "term": "pulmonary",
+          "c_tfidf": 0.1379
+        },
+        {
+          "term": "hypertension",
+          "c_tfidf": 0.1102
+        },
+        {
+          "term": "patients",
+          "c_tfidf": 0.0983
+        },
+        {
+          "term": "arterial",
+          "c_tfidf": 0.0643
+        },
+        {
+          "term": "heart",
+          "c_tfidf": 0.0595
+        },
+        {
+          "term": "pah",
+          "c_tfidf": 0.0532
+        },
+        {
+          "term": "disease",
+          "c_tfidf": 0.0457
+        },
+        {
+          "term": "therapy",
+          "c_tfidf": 0.0337
+        },
+        {
+          "term": "eur",
+          "c_tfidf": 0.0335
+        },
+        {
+          "term": "respir",
+          "c_tfidf": 0.0334
+        }
+      ],
+      "paper_coverage": 22,
+      "share_pct": 15.2,
+      "representative_chunks": [
+        {
+          "chunk_id": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md_148",
+          "paper": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md",
+          "section": "Body",
+          "excerpt": "U pacientů bez opakované bolesti na hrudi, s normálním EKG nálezem a normálními hodnotami srdečního troponinu (preferenčně vysoce senzitivního – hscTn), ale s trvajícím podezřením na AKS se před rozhodnutím o invazivním přístupu doporučuje CT koronarograﬁ e a/..."
+        },
+        {
+          "chunk_id": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md_675",
+          "paper": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md",
+          "section": "Body",
+          "excerpt": "Doporučuje se, aby pacienti s vysokým rizikem s úspěšnou reperfuzní terapií a nekomplikovaným klinickým průběhem (včetně všech pacientů se STEMI a pacientů s velmi vysokým rizikem NSTE-AKS) zůstali na JIP/KJ minimálně 24 hodin, pokud je to možné, po kterých mo..."
+        },
+        {
+          "chunk_id": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md_1221",
+          "paper": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md",
+          "section": "Body",
+          "excerpt": "Doporučuje se, aby pacienti s vysokým rizikem s úspěšnou reperfuzní terapií a nekomplikovaným klinickým průběhem (včetně všech pacientů se STEMI a pacientů s velmi vysokým rizikem NSTE-AKS) zůstali na JIP/KJ minimálně 24 hodin, pokud je to možné, po kterých mo..."
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "name": "Topic 4: lymphoma / aging / cell",
+      "short_label": "lymphoma / aging / cell",
+      "chunk_count": 608,
+      "keywords": [
+        {
+          "term": "lymphoma",
+          "c_tfidf": 0.0788
+        },
+        {
+          "term": "aging",
+          "c_tfidf": 0.0737
+        },
+        {
+          "term": "cell",
+          "c_tfidf": 0.0687
+        },
+        {
+          "term": "mice",
+          "c_tfidf": 0.0378
+        },
+        {
+          "term": "disease",
+          "c_tfidf": 0.0377
+        },
+        {
+          "term": "blood",
+          "c_tfidf": 0.0345
+        },
+        {
+          "term": "clinical",
+          "c_tfidf": 0.0324
+        },
+        {
+          "term": "patients",
+          "c_tfidf": 0.0321
+        },
+        {
+          "term": "genetic",
+          "c_tfidf": 0.0314
+        },
+        {
+          "term": "associated",
+          "c_tfidf": 0.031
+        }
+      ],
+      "paper_coverage": 15,
+      "share_pct": 10.0,
+      "representative_chunks": [
+        {
+          "chunk_id": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md_8",
+          "paper": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md",
+          "section": "Body",
+          "excerpt": "In 2013, we suggested nine molecular, cellular, and systemic hallmarks of aging: DNA instability, telomere attrition, epigenetic alterations, loss of proteostasis, deregulated nutrient-sensing, mitochondrial dysfunction, cellular senescence, stem cell exhausti..."
+        },
+        {
+          "chunk_id": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md_390",
+          "paper": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md",
+          "section": "Body",
+          "excerpt": "27. Fahy, G.M., Brooke, R.T., Watson, J.P., Good, Z., Vasanawala, S.S., Maecker, H., Leipold, M.D., Lin, D.T.S., Kobor, M.S., and Horvath, S. (2019). Reversal of epigenetic aging and immunosenescent trends in humans. Aging Cell 18, e13028. https://doi.org/10.1..."
+        },
+        {
+          "chunk_id": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md_0",
+          "paper": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md",
+          "section": "Body",
+          "excerpt": "---\ntitle: \"Hallmarks of aging: An expanding universe\"\nauthors: \"López-Otín\"\nyear: 2023\njournal: \"Cell\"\ndoi: \"10.1016/j.cell.2022.11.001\"\nurl: \"https://doi.org/10.1016/j.cell.2022.11.001\"\npaper_id: \"EXT-06\"\nsource_pdf: \"01_papers/raw_pdf/2023_López-Otín_Hallma..."
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "name": "Topic 5: project / package / python",
+      "short_label": "project / package / python",
+      "chunk_count": 243,
+      "keywords": [
+        {
+          "term": "project",
+          "c_tfidf": 0.0798
+        },
+        {
+          "term": "package",
+          "c_tfidf": 0.0678
+        },
+        {
+          "term": "python",
+          "c_tfidf": 0.057
+        },
+        {
+          "term": "core",
+          "c_tfidf": 0.0455
+        },
+        {
+          "term": "software",
+          "c_tfidf": 0.0435
+        },
+        {
+          "term": "community",
+          "c_tfidf": 0.0346
+        },
+        {
+          "term": "time",
+          "c_tfidf": 0.0327
+        },
+        {
+          "term": "contributors",
+          "c_tfidf": 0.0325
+        },
+        {
+          "term": "tools",
+          "c_tfidf": 0.0319
+        },
+        {
+          "term": "code",
+          "c_tfidf": 0.0319
+        }
+      ],
+      "paper_coverage": 20,
+      "share_pct": 4.0,
+      "representative_chunks": [
+        {
+          "chunk_id": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md_11",
+          "paper": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md",
+          "section": "Body",
+          "excerpt": "The Astropy Project supports and fosters the development of open-source and openly developed Python packages that provide commonly needed functionality to the astronomical community. A key element of the Astropy Project is the core package astropy, which serve..."
+        },
+        {
+          "chunk_id": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md_165",
+          "paper": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md",
+          "section": "Body",
+          "excerpt": "The Astropy Project has continued to serve as an active, community-oriented software project with a wide reach and growing impact, both within astronomy and astrophysics and in broader scientiﬁc software communities. The Project is in the midst of setting up i..."
+        },
+        {
+          "chunk_id": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md_17",
+          "paper": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md",
+          "section": "Body",
+          "excerpt": "One of the factors that has led to its rapid ascent in popularity in scientiﬁc contexts is the combination of volunteer-driven and professionally supported effort behind developing communityoriented open-source software tools and fostering communities of users..."
+        }
+      ]
+    }
+  ],
+  "paper_profiles": [
+    {
+      "paper": "2023_Dwivedi_Opinion_Paper_“So_what_if_ChatGPT.md",
+      "valid_chunks": 704,
+      "dominant_topic": 0,
+      "dominant_share": 49.6,
+      "secondary_topic": 1,
+      "secondary_share": 26.7,
+      "cross_paper_edges": 3305,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 349,
+        "Topic_1": 188,
+        "Topic_2": 112,
+        "Topic_3": 4,
+        "Topic_4": 2,
+        "Topic_5": 49
+      }
+    },
+    {
+      "paper": "2024_Byrne_Doporučení_ESC_pro_léčbu_akutních_k.md",
+      "valid_chunks": 389,
+      "dominant_topic": 3,
+      "dominant_share": 99.5,
+      "secondary_topic": 4,
+      "secondary_share": 0.5,
+      "cross_paper_edges": 1944,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_3": 387,
+        "Topic_4": 2
+      }
+    },
+    {
+      "paper": "2023_Humbert_2022_ESCERS_Guidelines_for_the_dia.md",
+      "valid_chunks": 592,
+      "dominant_topic": 3,
+      "dominant_share": 81.2,
+      "secondary_topic": 4,
+      "secondary_share": 13.7,
+      "cross_paper_edges": 1929,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 1,
+        "Topic_1": 28,
+        "Topic_3": 481,
+        "Topic_4": 81,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "1986_Petty_The_Elaboration_Likelihood_Mod.md",
+      "valid_chunks": 297,
+      "dominant_topic": 0,
+      "dominant_share": 99.0,
+      "secondary_topic": 1,
+      "secondary_share": 0.7,
+      "cross_paper_edges": 1628,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 294,
+        "Topic_1": 2,
+        "Topic_4": 1
+      }
+    },
+    {
+      "paper": "2023_Kasneci_ChatGPT_for_good_On_opportunities.md",
+      "valid_chunks": 107,
+      "dominant_topic": 1,
+      "dominant_share": 55.1,
+      "secondary_topic": 0,
+      "secondary_share": 33.6,
+      "cross_paper_edges": 1503,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 36,
+        "Topic_1": 59,
+        "Topic_3": 2,
+        "Topic_5": 10
+      }
+    },
+    {
+      "paper": "2003_Sussman_Informational_Influence_in_Organiza.md",
+      "valid_chunks": 117,
+      "dominant_topic": 0,
+      "dominant_share": 51.3,
+      "secondary_topic": 1,
+      "secondary_share": 38.5,
+      "cross_paper_edges": 1281,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 60,
+        "Topic_1": 45,
+        "Topic_2": 10,
+        "Topic_5": 2
+      }
+    },
+    {
+      "paper": "2023_Hassija_Interpreting_Black-Box_Models__A_Re.md",
+      "valid_chunks": 220,
+      "dominant_topic": 1,
+      "dominant_share": 74.5,
+      "secondary_topic": 0,
+      "secondary_share": 18.6,
+      "cross_paper_edges": 1150,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 41,
+        "Topic_1": 164,
+        "Topic_3": 1,
+        "Topic_4": 1,
+        "Topic_5": 13
+      }
+    },
+    {
+      "paper": "2024_Işık_The_Effect_of_Social_Media_Marketin.md",
+      "valid_chunks": 105,
+      "dominant_topic": 2,
+      "dominant_share": 49.5,
+      "secondary_topic": 1,
+      "secondary_share": 26.7,
+      "cross_paper_edges": 959,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 22,
+        "Topic_1": 28,
+        "Topic_2": 52,
+        "Topic_3": 3
+      }
+    },
+    {
+      "paper": "2023_Kung_Performance_of_ChatGPT_on_USMLE_Po.md",
+      "valid_chunks": 63,
+      "dominant_topic": 1,
+      "dominant_share": 65.1,
+      "secondary_topic": 0,
+      "secondary_share": 22.2,
+      "cross_paper_edges": 914,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 14,
+        "Topic_1": 41,
+        "Topic_3": 2,
+        "Topic_4": 1,
+        "Topic_5": 5
+      }
+    },
+    {
+      "paper": "2025_Zhuang_What_makes_UGC_more_popular_on_soci.md",
+      "valid_chunks": 107,
+      "dominant_topic": 2,
+      "dominant_share": 44.9,
+      "secondary_topic": 1,
+      "secondary_share": 28.0,
+      "cross_paper_edges": 848,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 29,
+        "Topic_1": 30,
+        "Topic_2": 48
+      }
+    },
+    {
+      "paper": "2023_Massa_The_iplatform.md",
+      "valid_chunks": 95,
+      "dominant_topic": 0,
+      "dominant_share": 71.6,
+      "secondary_topic": 2,
+      "secondary_share": 15.8,
+      "cross_paper_edges": 845,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 68,
+        "Topic_1": 6,
+        "Topic_2": 15,
+        "Topic_3": 6
+      }
+    },
+    {
+      "paper": "2007_Park_The_Effect_of_On-Line_Consumer_Revi.md",
+      "valid_chunks": 122,
+      "dominant_topic": 0,
+      "dominant_share": 46.7,
+      "secondary_topic": 1,
+      "secondary_share": 44.3,
+      "cross_paper_edges": 843,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 57,
+        "Topic_1": 54,
+        "Topic_2": 8,
+        "Topic_4": 1,
+        "Topic_5": 2
+      }
+    },
+    {
+      "paper": "2018_Chong_Analyzing_key_influences_of_tourist.md",
+      "valid_chunks": 94,
+      "dominant_topic": 1,
+      "dominant_share": 44.7,
+      "secondary_topic": 2,
+      "secondary_share": 28.7,
+      "cross_paper_edges": 812,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 21,
+        "Topic_1": 42,
+        "Topic_2": 27,
+        "Topic_5": 4
+      }
+    },
+    {
+      "paper": "2025_Roth-Cohen_The_effect_of_non-celebrity_influen.md",
+      "valid_chunks": 92,
+      "dominant_topic": 0,
+      "dominant_share": 47.8,
+      "secondary_topic": 2,
+      "secondary_share": 30.4,
+      "cross_paper_edges": 776,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 44,
+        "Topic_1": 20,
+        "Topic_2": 28
+      }
+    },
+    {
+      "paper": "2019_Hou_Understanding_Facebook_to_Instagram.md",
+      "valid_chunks": 93,
+      "dominant_topic": 2,
+      "dominant_share": 88.2,
+      "secondary_topic": 1,
+      "secondary_share": 11.8,
+      "cross_paper_edges": 700,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_1": 11,
+        "Topic_2": 82
+      }
+    },
+    {
+      "paper": "2020_Hussain_Consumers’_Motivational_Involvement.md",
+      "valid_chunks": 78,
+      "dominant_topic": 2,
+      "dominant_share": 52.6,
+      "secondary_topic": 1,
+      "secondary_share": 26.9,
+      "cross_paper_edges": 675,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 16,
+        "Topic_1": 21,
+        "Topic_2": 41
+      }
+    },
+    {
+      "paper": "2018_Chaoguang_Exploring_the_determinants_of_healt.md",
+      "valid_chunks": 88,
+      "dominant_topic": 0,
+      "dominant_share": 52.3,
+      "secondary_topic": 1,
+      "secondary_share": 26.1,
+      "cross_paper_edges": 673,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 46,
+        "Topic_1": 23,
+        "Topic_2": 17,
+        "Topic_3": 2
+      }
+    },
+    {
+      "paper": "2014_Chang_The_push,_pull_and_mooring_effects.md",
+      "valid_chunks": 81,
+      "dominant_topic": 2,
+      "dominant_share": 84.0,
+      "secondary_topic": 1,
+      "secondary_share": 16.0,
+      "cross_paper_edges": 669,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_1": 13,
+        "Topic_2": 68
+      }
+    },
+    {
+      "paper": "1989_Davis_Perceived_Usefulness,_Perceived_Eas.md",
+      "valid_chunks": 153,
+      "dominant_topic": 1,
+      "dominant_share": 97.4,
+      "secondary_topic": 0,
+      "secondary_share": 2.0,
+      "cross_paper_edges": 661,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 3,
+        "Topic_1": 149,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "2024_Barnidge_Social_media_news_deserts_Digital.md",
+      "valid_chunks": 70,
+      "dominant_topic": 1,
+      "dominant_share": 37.1,
+      "secondary_topic": 0,
+      "secondary_share": 32.9,
+      "cross_paper_edges": 635,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 23,
+        "Topic_1": 26,
+        "Topic_2": 21
+      }
+    },
+    {
+      "paper": "2023_López-Otín_Hallmarks_of_aging_An_expanding_un.md",
+      "valid_chunks": 342,
+      "dominant_topic": 4,
+      "dominant_share": 100.0,
+      "secondary_topic": 4,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 634,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_4": 342
+      }
+    },
+    {
+      "paper": "2021_Belanche_Building_influencers'_credibility_o.md",
+      "valid_chunks": 82,
+      "dominant_topic": 0,
+      "dominant_share": 58.5,
+      "secondary_topic": 2,
+      "secondary_share": 25.6,
+      "cross_paper_edges": 630,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 48,
+        "Topic_1": 12,
+        "Topic_2": 21,
+        "Topic_4": 1
+      }
+    },
+    {
+      "paper": "2026_Gallagher_Designing_for_Safety_in_Sensitive_O.md",
+      "valid_chunks": 111,
+      "dominant_topic": 2,
+      "dominant_share": 43.2,
+      "secondary_topic": 1,
+      "secondary_share": 29.7,
+      "cross_paper_edges": 608,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 29,
+        "Topic_1": 33,
+        "Topic_2": 48,
+        "Topic_4": 1
+      }
+    },
+    {
+      "paper": "2021_Lee_Perceived_authenticity_of_social_me.md",
+      "valid_chunks": 73,
+      "dominant_topic": 1,
+      "dominant_share": 39.7,
+      "secondary_topic": 0,
+      "secondary_share": 31.5,
+      "cross_paper_edges": 603,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 23,
+        "Topic_1": 29,
+        "Topic_2": 21
+      }
+    },
+    {
+      "paper": "2021_Stern_Confessions_and_Tweets_Social_Medi.md",
+      "valid_chunks": 100,
+      "dominant_topic": 0,
+      "dominant_share": 65.0,
+      "secondary_topic": 2,
+      "secondary_share": 22.0,
+      "cross_paper_edges": 597,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 65,
+        "Topic_1": 6,
+        "Topic_2": 22,
+        "Topic_3": 7
+      }
+    },
+    {
+      "paper": "2008_Zhao_Identity_construction_on_Facebook.md",
+      "valid_chunks": 79,
+      "dominant_topic": 2,
+      "dominant_share": 44.3,
+      "secondary_topic": 0,
+      "secondary_share": 43.0,
+      "cross_paper_edges": 591,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 34,
+        "Topic_1": 9,
+        "Topic_2": 35,
+        "Topic_3": 1
+      }
+    },
+    {
+      "paper": "2018_Tajudeen_Understanding_the_impact_of_social.md",
+      "valid_chunks": 99,
+      "dominant_topic": 2,
+      "dominant_share": 51.5,
+      "secondary_topic": 1,
+      "secondary_share": 48.5,
+      "cross_paper_edges": 570,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_1": 48,
+        "Topic_2": 51
+      }
+    },
+    {
+      "paper": "2023_Huang_Military’s_public_relations_practic.md",
+      "valid_chunks": 87,
+      "dominant_topic": 2,
+      "dominant_share": 47.1,
+      "secondary_topic": 0,
+      "secondary_share": 36.8,
+      "cross_paper_edges": 560,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 32,
+        "Topic_1": 11,
+        "Topic_2": 41,
+        "Topic_3": 2,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "2005_Hatch_The_Dynamics_of_Organizational.md",
+      "valid_chunks": 114,
+      "dominant_topic": 0,
+      "dominant_share": 78.1,
+      "secondary_topic": 1,
+      "secondary_share": 11.4,
+      "cross_paper_edges": 533,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 89,
+        "Topic_1": 13,
+        "Topic_2": 12
+      }
+    },
+    {
+      "paper": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "valid_chunks": 73,
+      "dominant_topic": 1,
+      "dominant_share": 35.6,
+      "secondary_topic": 2,
+      "secondary_share": 30.1,
+      "cross_paper_edges": 522,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 21,
+        "Topic_1": 26,
+        "Topic_2": 22,
+        "Topic_5": 4
+      }
+    },
+    {
+      "paper": "2020_Thomassen_Prosocial_Compensation_Following_a.md",
+      "valid_chunks": 125,
+      "dominant_topic": 1,
+      "dominant_share": 45.6,
+      "secondary_topic": 0,
+      "secondary_share": 28.8,
+      "cross_paper_edges": 520,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 36,
+        "Topic_1": 57,
+        "Topic_2": 31,
+        "Topic_3": 1
+      }
+    },
+    {
+      "paper": "2014_Men_Why_Leadership_Matters_to_Internal.md",
+      "valid_chunks": 114,
+      "dominant_topic": 0,
+      "dominant_share": 61.4,
+      "secondary_topic": 1,
+      "secondary_share": 38.6,
+      "cross_paper_edges": 506,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 70,
+        "Topic_1": 44
+      }
+    },
+    {
+      "paper": "2025_Barfucci_Militarizing_Femininity_on_Social_M.md",
+      "valid_chunks": 98,
+      "dominant_topic": 0,
+      "dominant_share": 80.6,
+      "secondary_topic": 2,
+      "secondary_share": 8.2,
+      "cross_paper_edges": 466,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 79,
+        "Topic_1": 7,
+        "Topic_2": 8,
+        "Topic_4": 4
+      }
+    },
+    {
+      "paper": "2013_Kim_Stumbling_upon_news_on_the_Internet.md",
+      "valid_chunks": 59,
+      "dominant_topic": 0,
+      "dominant_share": 69.5,
+      "secondary_topic": 1,
+      "secondary_share": 25.4,
+      "cross_paper_edges": 465,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 41,
+        "Topic_1": 15,
+        "Topic_2": 3
+      }
+    },
+    {
+      "paper": "2022_Alaggio_The_5th_edition_of_the_World_Health.md",
+      "valid_chunks": 135,
+      "dominant_topic": 4,
+      "dominant_share": 94.1,
+      "secondary_topic": 3,
+      "secondary_share": 5.2,
+      "cross_paper_edges": 442,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_3": 7,
+        "Topic_4": 127
+      }
+    },
+    {
+      "paper": "2022_Damschroder_The_updated_Consolidated_Framework.md",
+      "valid_chunks": 140,
+      "dominant_topic": 1,
+      "dominant_share": 95.0,
+      "secondary_topic": 5,
+      "secondary_share": 2.1,
+      "cross_paper_edges": 436,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 3,
+        "Topic_1": 133,
+        "Topic_3": 1,
+        "Topic_5": 3
+      }
+    },
+    {
+      "paper": "2025_Bonifazi_Defining,_Detecting,_and_Characteri.md",
+      "valid_chunks": 90,
+      "dominant_topic": 1,
+      "dominant_share": 46.7,
+      "secondary_topic": 2,
+      "secondary_share": 46.7,
+      "cross_paper_edges": 385,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 1,
+        "Topic_1": 42,
+        "Topic_2": 42,
+        "Topic_5": 5
+      }
+    },
+    {
+      "paper": "2021_Cinelli_The_echo_chamber_effect_on_social_m.md",
+      "valid_chunks": 44,
+      "dominant_topic": 2,
+      "dominant_share": 38.6,
+      "secondary_topic": 0,
+      "secondary_share": 36.4,
+      "cross_paper_edges": 380,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 16,
+        "Topic_1": 9,
+        "Topic_2": 17,
+        "Topic_5": 2
+      }
+    },
+    {
+      "paper": "1998_Gray_Managing_Corporate_Image_and_C.md",
+      "valid_chunks": 46,
+      "dominant_topic": 0,
+      "dominant_share": 41.3,
+      "secondary_topic": 1,
+      "secondary_share": 37.0,
+      "cross_paper_edges": 343,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 19,
+        "Topic_1": 17,
+        "Topic_2": 10
+      }
+    },
+    {
+      "paper": "1986_Dowling_Managing_your_corporate_images.md",
+      "valid_chunks": 41,
+      "dominant_topic": 0,
+      "dominant_share": 65.9,
+      "secondary_topic": 1,
+      "secondary_share": 34.1,
+      "cross_paper_edges": 324,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 27,
+        "Topic_1": 14
+      }
+    },
+    {
+      "paper": "2022_Leslie_Discovery_and_quantification_of_pla.md",
+      "valid_chunks": 82,
+      "dominant_topic": 4,
+      "dominant_share": 51.2,
+      "secondary_topic": 1,
+      "secondary_share": 40.2,
+      "cross_paper_edges": 126,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_1": 33,
+        "Topic_3": 7,
+        "Topic_4": 42
+      }
+    },
+    {
+      "paper": "2022_The_Astropy_Collaboration_The_Astropy_Project_Sustaining_and.md",
+      "valid_chunks": 137,
+      "dominant_topic": 5,
+      "dominant_share": 97.1,
+      "secondary_topic": 1,
+      "secondary_share": 1.5,
+      "cross_paper_edges": 126,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 2,
+        "Topic_3": 1,
+        "Topic_4": 1,
+        "Topic_5": 133
+      }
+    },
+    {
+      "paper": "2025_李岱樺_探討Z世代社群媒體用戶持續使用意圖之影響因素—以Thread.md",
+      "valid_chunks": 13,
+      "dominant_topic": 2,
+      "dominant_share": 76.9,
+      "secondary_topic": 0,
+      "secondary_share": 15.4,
+      "cross_paper_edges": 113,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 2,
+        "Topic_1": 1,
+        "Topic_2": 10
+      }
+    },
+    {
+      "paper": "2022_李冠成_民眾對國軍印象不佳的成因及影響_次級資料的驗證與探索運用.md",
+      "valid_chunks": 50,
+      "dominant_topic": 0,
+      "dominant_share": 62.0,
+      "secondary_topic": 1,
+      "secondary_share": 20.0,
+      "cross_paper_edges": 103,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 31,
+        "Topic_1": 10,
+        "Topic_2": 1,
+        "Topic_3": 3,
+        "Topic_4": 1,
+        "Topic_5": 4
+      }
+    },
+    {
+      "paper": "2020_Hong_Do_you_filter_who_you_are_Excessi.md",
+      "valid_chunks": 3,
+      "dominant_topic": 2,
+      "dominant_share": 66.7,
+      "secondary_topic": 1,
+      "secondary_share": 33.3,
+      "cross_paper_edges": 61,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "2026_Luebke_“Vote_for_Me,_I_Am_Authentic”_Perf.md",
+      "valid_chunks": 19,
+      "dominant_topic": 0,
+      "dominant_share": 63.2,
+      "secondary_topic": 1,
+      "secondary_share": 31.6,
+      "cross_paper_edges": 60,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 12,
+        "Topic_1": 6,
+        "Topic_3": 1
+      }
+    },
+    {
+      "paper": "2025_楊國志_社群媒體資訊傳遞對消費者影響因素之探討-以國軍台中某單位為例.md",
+      "valid_chunks": 3,
+      "dominant_topic": 2,
+      "dominant_share": 66.7,
+      "secondary_topic": 1,
+      "secondary_share": 33.3,
+      "cross_paper_edges": 55,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "2019_林曉明_新媒體時代對國軍新聞處理之影響-以國防部發言人臉書為例.md",
+      "valid_chunks": 4,
+      "dominant_topic": 2,
+      "dominant_share": 75.0,
+      "secondary_topic": 3,
+      "secondary_share": 25.0,
+      "cross_paper_edges": 41,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_2": 3,
+        "Topic_3": 1
+      }
+    },
+    {
+      "paper": "2020_傅文成_募兵行不行？國軍招募廣告的效能檢驗_調節焦點與社會距離的觀點.md",
+      "valid_chunks": 4,
+      "dominant_topic": 0,
+      "dominant_share": 75.0,
+      "secondary_topic": 1,
+      "secondary_share": 25.0,
+      "cross_paper_edges": 29,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 3,
+        "Topic_1": 1
+      }
+    },
+    {
+      "paper": "1992_Walther_Interpersonal_Effects_in_Compu.md",
+      "valid_chunks": 1,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 27,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 1
+      }
+    },
+    {
+      "paper": "2021_林中瑛_國軍社群媒體發布訊息之框架策略分析_以《中華民國陸軍臉書》為.md",
+      "valid_chunks": 1,
+      "dominant_topic": 3,
+      "dominant_share": 100.0,
+      "secondary_topic": 3,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 18,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_3": 1
+      }
+    },
+    {
+      "paper": "2021_黃証廉_提升國軍形象研究_以社群媒體LINE_運用為例.md",
+      "valid_chunks": 1,
+      "dominant_topic": 3,
+      "dominant_share": 100.0,
+      "secondary_topic": 3,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 16,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_3": 1
+      }
+    },
+    {
+      "paper": "2018_羅治傑_正面與負面網路訊息影響國軍形象的大數據分析.md",
+      "valid_chunks": 2,
+      "dominant_topic": 1,
+      "dominant_share": 100.0,
+      "secondary_topic": 1,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 13,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 2
+      }
+    },
+    {
+      "paper": "candidate_papers_02.md",
+      "valid_chunks": 2,
+      "dominant_topic": 1,
+      "dominant_share": 50.0,
+      "secondary_topic": 5,
+      "secondary_share": 50.0,
+      "cross_paper_edges": 11,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "candidate_papers.md",
+      "valid_chunks": 2,
+      "dominant_topic": 1,
+      "dominant_share": 50.0,
+      "secondary_topic": 5,
+      "secondary_share": 50.0,
+      "cross_paper_edges": 10,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "candidate_papers_03.md",
+      "valid_chunks": 2,
+      "dominant_topic": 1,
+      "dominant_share": 50.0,
+      "secondary_topic": 5,
+      "secondary_share": 50.0,
+      "cross_paper_edges": 9,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "candidate_papers_01.md",
+      "valid_chunks": 2,
+      "dominant_topic": 1,
+      "dominant_share": 50.0,
+      "secondary_topic": 5,
+      "secondary_share": 50.0,
+      "cross_paper_edges": 8,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 1,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "1995_Baudrillard_Simulacra_and_Simulation.md",
+      "valid_chunks": 2,
+      "dominant_topic": 1,
+      "dominant_share": 50.0,
+      "secondary_topic": 0,
+      "secondary_share": 50.0,
+      "cross_paper_edges": 7,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 1,
+        "Topic_1": 1
+      }
+    },
+    {
+      "paper": "2019_張馨予_臉書vs._LINE_社群媒體上不經意接觸新聞之因素與影響.md",
+      "valid_chunks": 1,
+      "dominant_topic": 1,
+      "dominant_share": 100.0,
+      "secondary_topic": 1,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 6,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_1": 1
+      }
+    },
+    {
+      "paper": "2023_陳穎萱_閱聽人主動性與國軍形象之關聯.md",
+      "valid_chunks": 1,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 4,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 1
+      }
+    },
+    {
+      "paper": "2024_劉秀貞_新媒體時代的國軍形象研究_—以國軍化學兵支援新冠防疫任務為例.md",
+      "valid_chunks": 1,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 4,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 1
+      }
+    }
+  ],
+  "top_intra_topic_bridges": [
+    {
+      "sim": 1.0,
+      "topic_u": 5,
+      "topic_v": 5,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_6",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "If you would like to write for this, or any other Emerald publication, then please use our Emerald for Authors service information about how to choose which publication to write for and submission guidelines are availabl...",
+      "chunk_b": "2018_Chong_Analyzing_key_influences_of_tourist.md_6",
+      "paper_b": "2018_Chong_Analyzing_key_influences_of_tourist.md",
+      "section_b": "Body",
+      "excerpt_b": "If you would like to write for this, or any other Emerald publication, then please use our Emerald for Authors service information about how to choose which publication to write for and submission guidelines are availabl..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 5,
+      "topic_v": 5,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_7",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "Emerald is a global publisher linking research and practice to the benefit of society. The company manages a portfolio of more than 290 journals and over 2,350 books and book series volumes, as well as providing an exten...",
+      "chunk_b": "2018_Chong_Analyzing_key_influences_of_tourist.md_7",
+      "paper_b": "2018_Chong_Analyzing_key_influences_of_tourist.md",
+      "section_b": "Body",
+      "excerpt_b": "Emerald is a global publisher linking research and practice to the benefit of society. The company manages a portfolio of more than 290 journals and over 2,350 books and book series volumes, as well as providing an exten..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 5,
+      "topic_v": 5,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_8",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "Emerald is both COUNTER 4 and TRANSFER compliant. The organization is a partner of the Committee on Publication Ethics (COPE) and also works with Portico and the LOCKSS initiative for digital archive preservation....",
+      "chunk_b": "2018_Chong_Analyzing_key_influences_of_tourist.md_8",
+      "paper_b": "2018_Chong_Analyzing_key_influences_of_tourist.md",
+      "section_b": "Body",
+      "excerpt_b": "Emerald is both COUNTER 4 and TRANSFER compliant. The organization is a partner of the Committee on Publication Ethics (COPE) and also works with Portico and the LOCKSS initiative for digital archive preservation...."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 1,
+      "topic_v": 1,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_265",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "For instructions on how to order reprints of this article, please visit our website: www.emeraldgrouppublishing.com/licensing/reprints.htm Or contact us for further details: permissions@emeraldinsight.com...",
+      "chunk_b": "2021_Lee_Perceived_authenticity_of_social_me.md_286",
+      "paper_b": "2021_Lee_Perceived_authenticity_of_social_me.md",
+      "section_b": "Body",
+      "excerpt_b": "For instructions on how to order reprints of this article, please visit our website: www.emeraldgrouppublishing.com/licensing/reprints.htm Or contact us for further details: permissions@emeraldinsight.com..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 1,
+      "topic_v": 1,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_265",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "For instructions on how to order reprints of this article, please visit our website: www.emeraldgrouppublishing.com/licensing/reprints.htm Or contact us for further details: permissions@emeraldinsight.com...",
+      "chunk_b": "2019_Hou_Understanding_Facebook_to_Instagram.md_299",
+      "paper_b": "2019_Hou_Understanding_Facebook_to_Instagram.md",
+      "section_b": "Body",
+      "excerpt_b": "For instructions on how to order reprints of this article, please visit our website: www.emeraldgrouppublishing.com/licensing/reprints.htm Or contact us for further details: permissions@emeraldinsight.com..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 5,
+      "topic_v": 5,
+      "chunk_a": "2007_Park_The_Effect_of_On-Line_Consumer_Revi.md_6",
+      "paper_a": "2007_Park_The_Effect_of_On-Line_Consumer_Revi.md",
+      "section_a": "Body",
+      "excerpt_a": "JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide range of content in a trusted digital archive. We use information technology and tools to increase pro...",
+      "chunk_b": "1989_Davis_Perceived_Usefulness,_Perceived_Eas.md_5",
+      "paper_b": "1989_Davis_Perceived_Usefulness,_Perceived_Eas.md",
+      "section_b": "Body",
+      "excerpt_b": "JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide range of content in a trusted digital archive. We use information technology and tools to increase pro..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 1,
+      "topic_v": 1,
+      "chunk_a": "2021_Lee_Perceived_authenticity_of_social_me.md_286",
+      "paper_a": "2021_Lee_Perceived_authenticity_of_social_me.md",
+      "section_a": "Body",
+      "excerpt_a": "For instructions on how to order reprints of this article, please visit our website: www.emeraldgrouppublishing.com/licensing/reprints.htm Or contact us for further details: permissions@emeraldinsight.com...",
+      "chunk_b": "2019_Hou_Understanding_Facebook_to_Instagram.md_299",
+      "paper_b": "2019_Hou_Understanding_Facebook_to_Instagram.md",
+      "section_b": "Body",
+      "excerpt_b": "For instructions on how to order reprints of this article, please visit our website: www.emeraldgrouppublishing.com/licensing/reprints.htm Or contact us for further details: permissions@emeraldinsight.com..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 5,
+      "topic_v": 5,
+      "chunk_a": "candidate_papers_03.md_1",
+      "paper_a": "candidate_papers_03.md",
+      "section_a": "Body",
+      "excerpt_a": "> **檢索主題**：`Information Adoption Model` | **檢索年份**：2022-2026 | **檢索總數**：10 篇\n> **學術防護**：✅ 已依據外部設定排除巨型/爭議期刊（本次過濾 0 篇）\n>\n> ⚠️ **【系統自動化管理提示（請勿手動編輯）】**：\n> 本檔案由系統腳本自動維護，**請勿直接手動編輯此 Markdown 檔案**，以防格式錯位破壞資料完整性！\n> 所有候選文獻的納入、排除與...",
+      "chunk_b": "candidate_papers.md_1",
+      "paper_b": "candidate_papers.md",
+      "section_b": "Body",
+      "excerpt_b": "> **檢索主題**：`Information Adoption Model` | **檢索年份**：2022-2026 | **檢索總數**：10 篇\n> **學術防護**：✅ 已依據外部設定排除巨型/爭議期刊（本次過濾 0 篇）\n>\n> ⚠️ **【系統自動化管理提示（請勿手動編輯）】**：\n> 本檔案由系統腳本自動維護，**請勿直接手動編輯此 Markdown 檔案**，以防格式錯位破壞資料完整性！\n> 所有候選文獻的納入、排除與..."
+    }
+  ],
+  "top_inter_topic_bridges": [
+    {
+      "sim": 0.9602,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_4",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "To cite this document: Mehmet Gökerik, Ahmet Gürbüz, Ismail Erkan, Emmanuel Mogaji, Serap Sap, (2018) \"Surprise me with your ads! The impacts of guerrilla marketing in social media on brand image\", Asia Pacific Journal o...",
+      "chunk_b": "2024_Işık_The_Effect_of_Social_Media_Marketin.md_194",
+      "paper_b": "2024_Işık_The_Effect_of_Social_Media_Marketin.md",
+      "section_b": "Body",
+      "excerpt_b": "(2018). Surprise me with your ads! The impacts of guerrilla marketing in social media on brand image. Asia Pacific Journal of Marketing and Logistics, 30(5), 1222-1238. https://doi.org/10.1108/APJML-10-2017-0257 Gönülşen..."
+    },
+    {
+      "sim": 0.9358,
+      "topic_u": 1,
+      "topic_v": 2,
+      "chunk_a": "2021_Lee_Perceived_authenticity_of_social_me.md_0",
+      "paper_a": "2021_Lee_Perceived_authenticity_of_social_me.md",
+      "section_a": "Body",
+      "excerpt_a": "---\ntitle: \"Perceived authenticity of social media influencers: scale development and validation\"\nauthors: \"Lee\"\nyear: 2021\njournal: \"Journal of Research in Interactive Marketing\"\ndoi: \"10.1108/JRIM-12-2020-0253\"\nurl: \"h...",
+      "chunk_b": "2021_Belanche_Building_influencers'_credibility_o.md_0",
+      "paper_b": "2021_Belanche_Building_influencers'_credibility_o.md",
+      "section_b": "Body",
+      "excerpt_b": "---\ntitle: \"Building influencers' credibility on Instagram: Effects on followers’ attitudes and behavioral responses toward the influencer\"\nauthors: \"Belanche\"\nyear: 2021\njournal: \"Journal of Retailing and Consumer Servi..."
+    },
+    {
+      "sim": 0.9349,
+      "topic_u": 1,
+      "topic_v": 0,
+      "chunk_a": "2021_Lee_Perceived_authenticity_of_social_me.md_0",
+      "paper_a": "2021_Lee_Perceived_authenticity_of_social_me.md",
+      "section_a": "Body",
+      "excerpt_a": "---\ntitle: \"Perceived authenticity of social media influencers: scale development and validation\"\nauthors: \"Lee\"\nyear: 2021\njournal: \"Journal of Research in Interactive Marketing\"\ndoi: \"10.1108/JRIM-12-2020-0253\"\nurl: \"h...",
+      "chunk_b": "2025_Roth-Cohen_The_effect_of_non-celebrity_influen.md_0",
+      "paper_b": "2025_Roth-Cohen_The_effect_of_non-celebrity_influen.md",
+      "section_b": "Body",
+      "excerpt_b": "---\ntitle: \"The effect of non-celebrity influencers’ perceived authenticity on social media advertising outcomes\"\nauthors: \"Roth-Cohen\"\nyear: 2025\njournal: \"International Journal of Advertising\"\ndoi: \"10.1080/02650487.20..."
+    },
+    {
+      "sim": 0.932,
+      "topic_u": 2,
+      "topic_v": 1,
+      "chunk_a": "2025_Zhuang_What_makes_UGC_more_popular_on_soci.md_0",
+      "paper_a": "2025_Zhuang_What_makes_UGC_more_popular_on_soci.md",
+      "section_a": "Body",
+      "excerpt_a": "---\ntitle: \"What makes UGC more popular on social media platforms? Insights from information adoption theory\"\nauthors: \"Zhuang\"\nyear: 2025\njournal: \"Behaviour &amp; Information Technology\"\ndoi: \"10.1080/0144929X.2024.236...",
+      "chunk_b": "2018_Tajudeen_Understanding_the_impact_of_social.md_0",
+      "paper_b": "2018_Tajudeen_Understanding_the_impact_of_social.md",
+      "section_b": "Body",
+      "excerpt_b": "---\ntitle: \"Understanding the impact of social media usage among organizations\"\nauthors: \"Tajudeen\"\nyear: 2018\njournal: \"Information &amp; Management\"\ndoi: \"10.1016/j.im.2017.08.004\"\nurl: \"https://doi.org/10.1016/j.im.20..."
+    },
+    {
+      "sim": 0.9278,
+      "topic_u": 0,
+      "topic_v": 1,
+      "chunk_a": "2024_Barnidge_Social_media_news_deserts_Digital.md_0",
+      "paper_a": "2024_Barnidge_Social_media_news_deserts_Digital.md",
+      "section_a": "Body",
+      "excerpt_a": "---\ntitle: \"Social media news deserts: Digital inequalities and incidental news exposure on social media platforms\"\nauthors: \"Barnidge\"\nyear: 2024\njournal: \"New Media &amp; Society\"\ndoi: \"10.1177/14614448211059529\"\nurl: ...",
+      "chunk_b": "2018_Tajudeen_Understanding_the_impact_of_social.md_0",
+      "paper_b": "2018_Tajudeen_Understanding_the_impact_of_social.md",
+      "section_b": "Body",
+      "excerpt_b": "---\ntitle: \"Understanding the impact of social media usage among organizations\"\nauthors: \"Tajudeen\"\nyear: 2018\njournal: \"Information &amp; Management\"\ndoi: \"10.1016/j.im.2017.08.004\"\nurl: \"https://doi.org/10.1016/j.im.20..."
+    },
+    {
+      "sim": 0.9244,
+      "topic_u": 0,
+      "topic_v": 1,
+      "chunk_a": "2021_Stern_Confessions_and_Tweets_Social_Medi.md_0",
+      "paper_a": "2021_Stern_Confessions_and_Tweets_Social_Medi.md",
+      "section_a": "Body",
+      "excerpt_a": "---\ntitle: \"Confessions and Tweets: Social Media and Everyday Experience in the Israel Defense Forces\"\nauthors: \"Stern\"\nyear: 2021\njournal: \"Armed Forces &amp; Society\"\ndoi: \"10.1177/0095327X19859304\"\nurl: \"https://doi.o...",
+      "chunk_b": "2018_Tajudeen_Understanding_the_impact_of_social.md_0",
+      "paper_b": "2018_Tajudeen_Understanding_the_impact_of_social.md",
+      "section_b": "Body",
+      "excerpt_b": "---\ntitle: \"Understanding the impact of social media usage among organizations\"\nauthors: \"Tajudeen\"\nyear: 2018\njournal: \"Information &amp; Management\"\ndoi: \"10.1016/j.im.2017.08.004\"\nurl: \"https://doi.org/10.1016/j.im.20..."
+    },
+    {
+      "sim": 0.9192,
+      "topic_u": 0,
+      "topic_v": 2,
+      "chunk_a": "2025_Roth-Cohen_The_effect_of_non-celebrity_influen.md_0",
+      "paper_a": "2025_Roth-Cohen_The_effect_of_non-celebrity_influen.md",
+      "section_a": "Body",
+      "excerpt_a": "---\ntitle: \"The effect of non-celebrity influencers’ perceived authenticity on social media advertising outcomes\"\nauthors: \"Roth-Cohen\"\nyear: 2025\njournal: \"International Journal of Advertising\"\ndoi: \"10.1080/02650487.20...",
+      "chunk_b": "2021_Belanche_Building_influencers'_credibility_o.md_0",
+      "paper_b": "2021_Belanche_Building_influencers'_credibility_o.md",
+      "section_b": "Body",
+      "excerpt_b": "---\ntitle: \"Building influencers' credibility on Instagram: Effects on followers’ attitudes and behavioral responses toward the influencer\"\nauthors: \"Belanche\"\nyear: 2021\njournal: \"Journal of Retailing and Consumer Servi..."
+    },
+    {
+      "sim": 0.9191,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md_3",
+      "paper_a": "2018_Gökerik_Surprise_me_with_your_ads!_The_impa.md",
+      "section_a": "Body",
+      "excerpt_a": "## Asia Pacific Journal of Marketing and Logistics Surprise me with your ads! The impacts of guerrilla marketing in social media on brand image Mehmet Gökerik, Ahmet Gürbüz, Ismail Erkan, Emmanuel Mogaji, Serap Sap,...",
+      "chunk_b": "2024_Işık_The_Effect_of_Social_Media_Marketin.md_194",
+      "paper_b": "2024_Işık_The_Effect_of_Social_Media_Marketin.md",
+      "section_b": "Body",
+      "excerpt_b": "(2018). Surprise me with your ads! The impacts of guerrilla marketing in social media on brand image. Asia Pacific Journal of Marketing and Logistics, 30(5), 1222-1238. https://doi.org/10.1108/APJML-10-2017-0257 Gönülşen..."
+    }
+  ],
+  "topic_connectivity_and_holes": [
+    {
+      "topic_a": 3,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 1,
+      "centroid_cosine": 0.786,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 2,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 6,
+      "centroid_cosine": 0.7659,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 2,
+      "topic_b": 3,
+      "cross_paper_bridge_edges": 7,
+      "centroid_cosine": 0.7474,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 17,
+      "centroid_cosine": 0.7942,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 2,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 36,
+      "centroid_cosine": 0.8345,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 4,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 36,
+      "centroid_cosine": 0.8091,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 3,
+      "cross_paper_bridge_edges": 54,
+      "centroid_cosine": 0.7748,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 89,
+      "centroid_cosine": 0.8318,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 3,
+      "cross_paper_bridge_edges": 115,
+      "centroid_cosine": 0.8229,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 160,
+      "centroid_cosine": 0.8549,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 229,
+      "centroid_cosine": 0.904,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 3,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 319,
+      "centroid_cosine": 0.8922,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 2,
+      "cross_paper_bridge_edges": 913,
+      "centroid_cosine": 0.9448,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 2,
+      "cross_paper_bridge_edges": 1625,
+      "centroid_cosine": 0.9622,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 1,
+      "cross_paper_bridge_edges": 2045,
+      "centroid_cosine": 0.964,
+      "is_structural_hole": false
+    }
+  ]
+}

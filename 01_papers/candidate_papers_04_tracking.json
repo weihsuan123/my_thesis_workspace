@@ -1,0 +1,44 @@
+{
+  "sequence_id": "04",
+  "candidate_file": "candidate_papers_04.md",
+  "query": "\"social media\" \"information adoption model\" UGC",
+  "last_updated": "2026-11-19 15:44:18",
+  "summary": {
+    "total_candidates": 10,
+    "total_included": 3,
+    "oa_downloaded": 0,
+    "subscription_provided": 0,
+    "subscription_pending": 3
+  },
+  "oa_downloaded_papers": [],
+  "subscription_provided_papers": [],
+  "subscription_pending_papers": [
+    {
+      "index": 2,
+      "title": "Electronic word-of-mouth from video bloggers: The role of content quality and source homophily across hedonic and utilitarian products",
+      "first_author": "Filieri",
+      "year": 2023,
+      "source": "Journal of Business Research",
+      "doi": "https://doi.org/10.1016/j.jbusres.2023.113774",
+      "suggested_filename": "2023_Filieri_Electronic_word-of-mouth_from_video.pdf"
+    },
+    {
+      "index": 4,
+      "title": "The Influence of Source Credibility and Inspiration on Tourists’ Travel Planning Through Travel Vlogs",
+      "first_author": "Nguyen",
+      "year": 2023,
+      "source": "Journal of Travel Research",
+      "doi": "https://doi.org/10.1177/00472875231206538",
+      "suggested_filename": "2023_Nguyen_The_Influence_of_Source_Credibility.pdf"
+    },
+    {
+      "index": 10,
+      "title": "Expanding knowledge on emotional dynamics and viewer engagement: The role of travel influencers on youtube",
+      "first_author": "Yoo",
+      "year": 2024,
+      "source": "Journal of Innovation & Knowledge",
+      "doi": "https://doi.org/10.1016/j.jik.2024.100616",
+      "suggested_filename": "2024_Yoo_Expanding_knowledge_on_emotional_dy.pdf"
+    }
+  ]
+}

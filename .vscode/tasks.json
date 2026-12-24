@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "啟動 Streamlit 學術卡片中心",
+      "type": "shell",
+      "command": "/Users/wei/.venvs/thesis_env/bin/streamlit run skills/academic_reading_card/scripts/card_hub_app.py",
+      "windows": {
+        "command": ".\\run_card_hub.bat"
+      },
+      "osx": {
+        "command": "./run_card_hub.sh"
+      },
+      "options": {
+        "env": {
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ]
+}
